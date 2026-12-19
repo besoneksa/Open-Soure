@@ -124,15 +124,21 @@ video, and fixing it here costs only a few credits.
 The sheets are saved as **elements** in Higgsfield (e.g. `@Soldier`, `@PoppyField`, `@Rifle`);
 use exactly those names so the references attach automatically when pasted.
 
-Before writing, **research how this specific 2D style moves**: timing, held poses, camera
-behaviour. Use web search if it is available; otherwise state what you know about it. Key facts
-for most 2D: animated **on twos**, poses are **held and then snap** to the next pose, flat painted
-layers move with **parallax**.
+Before writing, **research how this specific 2D style moves**: timing, spacing, poses, camera
+behaviour. Use web search if it is available; otherwise say that you are working from what you
+know. **Motion rules are not the same for every 2D style**: look the style up in
+[references/motion-by-style.md](references/motion-by-style.md) and build the rules block from
+its row. Never paste one style's rules into another; for example "held poses that snap" is right
+for TV and graphic styles but wrong for classic Disney, which is full, fluid animation in arcs.
+
+What every 2D style shares: one camera move per shot, flat painted layers with parallax or
+multiplane depth, no 3D camera orbit, no photoreal lighting, no morphing. What varies: ones vs
+twos, held vs fluid poses, how much squash and stretch, and what "wrong" motion looks like
+(floaty for limited styles, stiff or linear for full-animation styles).
 
 The prompt must:
-- Open with an **ANIMATION RULES** block (style matches attached sheets, on twos, held poses
-  that snap, flat layers with parallax, one camera move per shot, no 3D camera orbit, no
-  photoreal lighting, no smooth floaty motion).
+- Open with an **ANIMATION RULES** block: the shared rules above plus the motion rules for the
+  chosen style, including what that style's motion must not look like.
 - Split the scene into **shots with timecodes**, each with camera position, camera movement and timing.
   Without that, the model picks a random zoom.
 - Describe **only motion**, never appearance. The sheets already define the look.
@@ -158,7 +164,7 @@ including a rewritten prompt where that helps.
 - [ ] One character, one location, one prop
 - [ ] Three-panel sheets on grey, zoomed in and checked
 - [ ] Elements saved in Higgsfield with the same names given to Claude
-- [ ] Motion researched, rules block written
+- [ ] Motion researched for this style, rules block built from that style's row
 - [ ] Drafted first, only kept takes upscaled
 
 For a new style, the process is identical: new references, and research the new style for both
