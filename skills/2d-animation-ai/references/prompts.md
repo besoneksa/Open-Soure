@@ -13,7 +13,8 @@ Fill the `[brackets]`. Keep the structure; it is what makes the prompts work.
 8. GPT Image: prop sheet (step 6)
 9. GPT Image: edit the master sheet (step 6)
 10. Seedance 2.5 request (step 7)
-11. Example Seedance 2.5 prompt (step 7)
+11. Example Seedance 2.5 prompt: painted 2D illustration (step 7)
+12. Example Seedance 2.5 prompt: classic Disney (step 7)
 
 ---
 
@@ -143,7 +144,9 @@ one. Start the prompt with an animation rules block, and only describe
 motion, not how things look.
 ```
 
-## 11. Example Seedance 2.5 prompt (step 7)
+## 11. Example Seedance 2.5 prompt: painted 2D illustration (step 7)
+
+A limited-motion style: held poses that snap. Do not reuse these rules for full-animation styles.
 
 ```
 ANIMATION RULES: hand-painted 2D animation matching the attached sheets.
@@ -157,4 +160,31 @@ SHOT 2 (4-8s): medium shot, slow push-in. He turns his head toward camera
 in two quick held steps, the goggles flicker cyan.
 SHOT 3 (8-10s): close-up on the goggles. One hard pulse of cyan light,
 then hold.
+```
+
+## 12. Example Seedance 2.5 prompt: classic Disney (step 7)
+
+A full-animation style: fluid motion in arcs. Elements: `@Mira`, `@Lighthouse`, `@Lantern`.
+
+```
+ANIMATION RULES: classic hand-drawn 2D feature animation matching the
+attached sheets. Full animation, mostly on twos, on ones for fast actions.
+Clear anticipation before every action, squash and stretch on the body,
+follow-through and overlapping action in hair, cloak and cloth. Every move
+travels in an arc with slow-in and slow-out. Flat cel colors over painted
+backgrounds, multiplane depth: foreground, character and background layers
+slide at different speeds. One camera move per shot. No 3D camera orbit,
+no photoreal lighting, no morphing, no stiff linear motion.
+
+SHOT 1 (0-3s): wide shot, static camera low on the rocks. Waves crash
+against the base of @Lighthouse. The top door swings open, @Mira crouches
+in anticipation, then steps out onto the balcony, hair and cloak trailing
+in the wind.
+SHOT 2 (3-6s): medium shot, slow multiplane truck-in. She shields her eyes,
+leans over the railing, then her eyes widen in a quick stretch take as she
+spots something off screen.
+SHOT 3 (6-8s): over-the-shoulder shot, static camera. A small ship far out
+on the dark sea rocks on the waves.
+SHOT 4 (8-10s): close-up, slight push-in. She swings @Lantern up in an arc,
+the flame flares bright, she holds the pose while her hair settles.
 ```

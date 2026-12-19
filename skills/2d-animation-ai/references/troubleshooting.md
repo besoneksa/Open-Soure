@@ -5,7 +5,9 @@
 | The face changes between shots | No sheet, or a busy sheet | Three-panel sheet, grey background, one face |
 | It starts looking 3D or glossy | Gradients or soft shading on the sheet | Clean the sheet in GPT Image; keep the ANIMATION RULES block |
 | The camera orbits the character | No camera instruction | One explicit camera move per shot |
-| Motion is smooth and floaty | The style's motion was not researched | Research how the style moves; animate on twos with held poses that snap |
+| Motion is smooth and floaty (limited styles: TV, graphic) | The style's motion was not researched | Research how the style moves; on twos with held poses that snap |
+| Motion is stiff, robotic or linear (full-animation styles: classic Disney) | Rules for a limited style were used, or no arcs asked for | Ask for anticipation, arcs, slow-in/slow-out, squash and stretch, follow-through |
+| Hair and clothes stop dead with the body | No follow-through asked for | Add follow-through and overlapping action to the rules block |
 | Background people melt | They have no sheets | A sheet for everyone clearly visible |
 | The prop changes shape | No prop sheet | Add a prop sheet as an element |
 
