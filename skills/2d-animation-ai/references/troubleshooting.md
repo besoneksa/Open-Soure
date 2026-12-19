@@ -3,7 +3,8 @@
 | What the user sees | Cause | Fix |
 |---|---|---|
 | The face changes between shots | No sheet, or a busy sheet | Three-panel sheet, grey background, one face |
-| It starts looking 3D or glossy | Gradients or soft shading on the sheet | Clean the sheet in GPT Image; keep the ANIMATION RULES block |
+| It starts looking 3D or glossy | Smooth airbrushed gradients or glossy shading on the sheet (watercolor washes are fine) | Clean the sheet in GPT Image; keep the ANIMATION RULES block |
+| Texture crawls, flickers or boils (watercolor, paint, pencil styles) | The model redraws the texture every frame | Add the textured-styles line from motion-by-style.md; keep holds long; check the sheet's texture is even |
 | The camera orbits the character | No camera instruction | One explicit camera move per shot |
 | Motion is smooth and floaty (limited styles: TV, graphic) | The style's motion was not researched | Research how the style moves; on twos with held poses that snap |
 | Motion is stiff, robotic or linear (full-animation styles: classic Disney) | Rules for a limited style were used, or no arcs asked for | Ask for anticipation, arcs, slow-in/slow-out, squash and stretch, follow-through |

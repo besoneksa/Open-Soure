@@ -113,6 +113,10 @@ The user attaches their Midjourney frame to GPT Image. Write prompts that enforc
 - Also a location plate (three-quarter view, no people, same light and time of day) and a
   prop sheet (front, side, back on grey).
 
+For **textured styles** (watercolor, paint, pencil), name the medium in MUST HOLD, e.g.
+"loose ink brush lines and transparent watercolor washes exactly like image 1". Soft washes
+belong to the style and stay; what to forbid is smooth airbrushed gradients and glossy shading.
+
 The first sheet is the **master**. For any change (new outfit, older version, a fix), attach the
 master and change **one thing per edit**. Five changes at once redraws the whole person.
 
