@@ -15,6 +15,7 @@ Fill the `[brackets]`. Keep the structure; it is what makes the prompts work.
 10. Seedance 2.5 request (step 7)
 11. Example Seedance 2.5 prompt: painted 2D illustration (step 7)
 12. Example Seedance 2.5 prompt: classic Disney (step 7)
+13. Example Seedance 2.5 prompt: watercolor / sumi-e anime (step 7)
 
 ---
 
@@ -163,6 +164,7 @@ then hold.
 ```
 
 ## 12. Example Seedance 2.5 prompt: classic Disney (step 7)
+13. Example Seedance 2.5 prompt: watercolor / sumi-e anime (step 7)
 
 A full-animation style: fluid motion in arcs. Elements: `@Mira`, `@Lighthouse`, `@Lantern`.
 
@@ -187,4 +189,29 @@ SHOT 3 (6-8s): over-the-shoulder shot, static camera. A small ship far out
 on the dark sea rocks on the waves.
 SHOT 4 (8-10s): close-up, slight push-in. She swings @Lantern up in an arc,
 the flame flares bright, she holds the pose while her hair settles.
+```
+
+## 13. Example Seedance 2.5 prompt: watercolor / sumi-e anime (step 7)
+
+A limited, textured style: held poses, and texture that must not flicker. Elements: `@Hana`,
+`@Platform`, `@Umbrella`.
+
+```
+ANIMATION RULES: Japanese anime in sumi-e watercolor style matching the
+attached sheets. Limited animation on threes, on twos only for the train
+and the wind. Held poses with small secondary motion (hair, sleeves, rain).
+Brush lines stay the same weight and shape on held frames; watercolor
+washes and paper texture stay fixed to the drawing and do not crawl,
+flicker or boil. Flat painted layers with parallax. One camera move per
+shot. No 3D camera orbit, no photoreal lighting, no cel-shaded CG look, no
+glossy shading, no morphing, no smooth floaty motion.
+
+SHOT 1 (0-3s): wide shot, static camera. Rain falls on @Platform, @Hana
+stands still under @Umbrella, only her sleeves move in the wind.
+SHOT 2 (3-6s): medium shot, slow pan left. A train slides into frame
+behind her, its wind lifts her hair and sleeves in a held flutter.
+SHOT 3 (6-8s): close-up, static. She lowers @Umbrella in two held steps,
+rain drops land on her face, she looks up.
+SHOT 4 (8-10s): wide shot, static. The train pulls away, the platform is
+empty, the umbrella lies open on the boards. Hold.
 ```
