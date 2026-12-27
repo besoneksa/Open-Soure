@@ -10,6 +10,8 @@
 - [ ] 6-8 major turning points; no subplot that does not feed the core
 - [ ] Reckoning pays off the central question fully, with an emotional sting and no sequel bait
 
+- [ ] World mode decided up front; if speculative, one rule shown early, with a cost, that never rescues the protagonist
+
 ## Scenes
 - [ ] Every scene shifts power or reveals a secret
 - [ ] No passive research or exposition scenes
@@ -27,6 +29,8 @@
 ## Clichés to cut
 - [ ] Twist from a random stranger or coincidence
 - [ ] "It was all a dream", amnesia, or an unknown twin as the main reveal
+- [ ] A parallel world, ghost, simulation or "dead all along" as a final surprise (fine only as a rule known from the start)
+- [ ] A supernatural rule that appears late or saves the protagonist without a cost
 - [ ] Villain explaining the plan
 - [ ] Sacrifice that is undone later
 - [ ] Open hook for a sequel instead of an ending

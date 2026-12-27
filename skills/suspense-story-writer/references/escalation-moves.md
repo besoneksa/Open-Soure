@@ -39,7 +39,8 @@ The safety net is stripped away, forcing a moral trade where every option hurts 
 
 ## Reckoning (always closes)
 Pay off the central question completely, leaving an emotional sting instead of sequel bait.
-- Cliché: a twist that cancels the story ("it was all a dream"), or an open hook for season two.
+- Cliché: a twist that cancels the story ("it was all a dream", "a parallel world", "dead all
+  along" revealed only now), or an open hook for season two.
 - Fresh: the answer reframes earlier scenes, the recurring object appears one last time with its
   final meaning, and the sting is about what the characters lost or became.
 
