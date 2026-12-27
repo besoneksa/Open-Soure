@@ -4,6 +4,10 @@
 Constant twists cause habituation: bigger shocks stop landing. Follow every major reveal with a
 calm scene where only the audience knows what changed.
 
+This does not clash with the re-hook in dopamine-loop.md: a quiet scene is calm on the surface but
+still carries an open loop, because the audience is waiting for a character to find out. Quiet
+means no new spike, not no open question.
+
 ## Vary reward timing
 Mix quick micro-payoffs (a lie caught within two pages or one scene) with slow burns (the opening
 question landing at the end), so the audience can never predict exactly when a twist will hit.

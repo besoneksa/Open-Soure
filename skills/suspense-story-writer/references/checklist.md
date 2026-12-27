@@ -18,6 +18,8 @@
 - [ ] Scenes and units end one beat early, on a reversal, new information or a moral trap
 
 ## Tension
+- [ ] Every unit has stakes (someone to root for, something at risk, a clock), a question, a head fake and a re-hook
+- [ ] Every head fake is set up earlier and makes sense on a rewatch
 - [ ] Spikes alternate with quiet dread
 - [ ] Payoff timing varies
 - [ ] Never more than the central question plus two major questions open
