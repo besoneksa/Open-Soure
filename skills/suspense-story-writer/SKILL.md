@@ -89,6 +89,15 @@ fields everywhere.
   quarters of the way through, plant it at least twice before, and make it change how earlier
   scenes read, not only what happens next.
 
+## Crime detail: expertise, not instructions
+
+Crime stories need characters who sound like experts, not a working recipe. Convey skill through
+confidence, consequence and a telling human detail ("nobody had changed the code in eleven
+years"), never through steps, tools, quantities or settings that would work in real life. This
+covers breaking into places, defeating security systems, making weapons, poisons or drugs, hacking,
+and evading investigators. If a scene seems to need the real method to be convincing, cut away
+from the method to its result or to someone's reaction.
+
 ## Point of view and tense
 
 Choose them before writing and keep them consistent. A first-person narrator telling the story
