@@ -18,7 +18,9 @@ one loop buys the trust to open a riskier one. In an outline, list the open ques
 episode or chapter group to check this.
 
 ## Warning signs in a draft
-- Three or more reveals in a row with no quiet scene between them.
+- Three or more reveals in a row with no quiet scene between them. Count scene-level reveals;
+  small confirmations forced out one by one inside a single confrontation count as one. In a
+  short story, a quiet beat (a paragraph of stillness or routine) can stand in for a quiet scene.
 - Every episode ends on the same kind of cliffhanger (always a door opening, always a phone call).
 - A question opened early and never mentioned again until the end.
 - Twists the audience could predict from the episode number alone.

@@ -7,6 +7,12 @@
 - **End one beat early.** Stop when the threat lands or the door opens; let imagination carry the
   suspense into the next scene.
 
+## Planting without exposition
+Every twist needs a plant, but a plant must not become a research scene. In order of preference:
+put it inside an active scene (an object in the room, a line in an argument); have another
+character push it on the protagonist (someone shows the photo, reads the message aloud); or, as a
+last resort, a solo beat of a few lines that leads straight into action.
+
 ## Dramatic irony
 Let the audience see a lie, an object or a threat slightly before a character does, so quiet
 conversations turn tense. After a major reveal, a calm domestic scene where only the audience

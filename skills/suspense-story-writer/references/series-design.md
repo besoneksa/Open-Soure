@@ -3,7 +3,7 @@
 ## Limited-series shape
 - **One big promise, resolved.** A clock or a mystery (heist, disappearance, trial, survival run)
   where the audience knows the truth will land by the finale.
-- **Lean cast, heavy friction.** 4-8 core characters whose goals collide.
+- **Lean cast, heavy friction.** 4-8 core characters whose goals collide (2-4 in a short story).
 - **Clear turning points.** Roughly 6-8 major shifts across the whole story.
 - **No bloated subplots.** Cut any side thread that does not feed the central mystery or the
   core relationship.

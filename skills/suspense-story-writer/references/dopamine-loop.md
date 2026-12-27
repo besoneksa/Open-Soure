@@ -32,6 +32,7 @@ loops remove the gap where people swipe or click away.
   audience knows something the characters do not (see tension.md).
 - Close one, open one: re-hooks must respect the open-questions limit (the central question plus
   at most two).
+- The final unit opens no new loop: it ends on the Reckoning's sting.
 
 ## Example
 

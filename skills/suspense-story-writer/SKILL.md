@@ -42,6 +42,23 @@ Settle this before outlining, and never switch modes in the reveal.
 A parallel world, a ghost or "dead all along" is a valid premise when it is the known rule from
 the start. It is a cliché when it arrives as the final surprise that cancels the story.
 
+## Units and scale
+
+Several rules talk about a "unit" or a "scene". Define them by format before applying them:
+
+| Format | Unit (runs the four-step loop, ends on a re-hook) | Scene |
+|---|---|---|
+| Limited series | Episode | One continuous time and place |
+| Serialized novel | Chapter group (episode equivalent); each chapter ends one beat early | One continuous time and place |
+| Short story (under ~10,000 words) | Section between breaks | One continuous time and place |
+
+**The final unit is exempt from the re-hook.** It ends on the Reckoning's emotional sting, one beat
+early, with no new loop opened.
+
+**Short stories scale down the cast**: 2-4 core characters. The protagonist and the main
+antagonist get full cards (want, flaw, secret); everyone else needs a want and one telling trait.
+Give a secondary character a secret only if it pays off.
+
 ## Tasks
 
 | The user wants | Do this |
@@ -55,7 +72,8 @@ the start. It is a cliché when it arrives as the final surprise that cancels th
 
 ## Building an outline
 
-1. **Character cards first** (4-8 core characters whose goals collide). For each: what they
+1. **Character cards first** (4-8 core characters whose goals collide; 2-4 in a short story,
+   see Units and scale). For each: what they
    want, the flaw that will drive a twist, the secret they keep, and what they will not give up.
    Antagonists get understandable motives; protagonists get real blind spots.
 2. **The central question**: the one thing viewers or readers need answered, and the clock or

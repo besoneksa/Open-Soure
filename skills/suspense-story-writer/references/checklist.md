@@ -5,7 +5,7 @@ self-review section in SKILL.md).
 
 ## Story
 - [ ] One central question with a clock or mystery that guarantees an answer
-- [ ] 4-8 core characters, each with a want, a flaw and a secret
+- [ ] Cast sized to the format: 4-8 core characters with want, flaw and secret (series, novel); 2-4 in a short story, full cards for protagonist and antagonist
 - [ ] Antagonist motives make sense from inside; protagonist has a real blind spot
 - [ ] Fracture is an irreversible choice the protagonist makes
 - [ ] Every twist traces back to a character flaw or an earlier setup
@@ -17,20 +17,20 @@ self-review section in SKILL.md).
 
 ## Scenes
 - [ ] Every scene shifts power or reveals a secret
-- [ ] No passive research or exposition scenes
+- [ ] No passive research or exposition scenes (a plant may sit inside an active scene, or be pushed on a character by someone else; a solo reading beat stays under a few lines and leads straight to action)
 - [ ] Emotion shown in actions, objects and choices
 - [ ] Recurring object or space changes meaning each time it returns
 - [ ] Scenes and units end one beat early, on a reversal, new information or a moral trap
 
 ## Tension
-- [ ] Every unit has stakes (someone to root for, something at risk, a clock), a question, a head fake and a re-hook
+- [ ] Every unit (as defined in SKILL.md, Units and scale) has stakes (someone to root for, something at risk, a clock), a question, a head fake and a re-hook; the final unit ends on the sting instead
 - [ ] Every head fake is set up earlier and makes sense on a rewatch
 - [ ] Spikes alternate with quiet dread
 - [ ] Payoff timing varies
 - [ ] Never more than the central question plus two major questions open
 
 ## Prose craft
-- [ ] No character explains their plan or motives unprompted; motives surface under pressure
+- [ ] No character explains their plan or motives unprompted; motives surface under pressure (an offer or threat in a negotiation is fine: The Cost often needs one)
 - [ ] The price the protagonist pays happens in a scene, not in a summary
 - [ ] Every threat set up is tested or paid off on the page, not dissolved
 - [ ] The main antagonist appears or acts on the page at least once
