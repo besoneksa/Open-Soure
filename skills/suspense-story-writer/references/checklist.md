@@ -37,9 +37,15 @@ breaks it.
 - [ ] Every threat set up is tested or paid off on the page, not dissolved
 - [ ] The main antagonist appears or acts on the page at least once
 - [ ] No coincidence carries a key turn; if two facts connect, the story shows why
-- [ ] Stock phrases cut ("the way men smile when...", "something moved in his face")
+- [ ] Stock phrases and repeated stylistic habits cut, in any language ("the way men smile when...", "something moved in his face", a simile word like "as if" or كأن used on every page)
 
 - [ ] Crime and security detail conveys expertise without steps, tools, quantities or settings that would work in real life
+
+## Language
+- [ ] Grammar and spelling checked
+- [ ] Register consistent (narration and each character's dialect; for Arabic see writing-in-arabic.md)
+- [ ] Cultural detail (institutions, religion, food, places, daily rhythm) true to the setting
+- [ ] Any departure from the skill's numbers (length, turning points, twist position) stated with a reason
 
 ## Continuity (for prose)
 - [ ] Ledger built and every scene re-read against it (references/continuity.md)
