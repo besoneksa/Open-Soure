@@ -26,6 +26,13 @@
 - [ ] Payoff timing varies
 - [ ] Never more than the central question plus two major questions open
 
+## Continuity (for prose)
+- [ ] Ledger built and every scene re-read against it (references/continuity.md)
+- [ ] Visible injuries and objects get reactions; every moved object has a mover
+- [ ] Nobody uses a number, address or fact they were never given
+- [ ] Narration never states something false about what a character knows
+- [ ] Every "who did this?" is answered
+
 ## Clichés to cut
 - [ ] Twist from a random stranger or coincidence
 - [ ] "It was all a dream", amnesia, or an unknown twin as the main reveal
