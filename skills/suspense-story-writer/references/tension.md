@@ -12,6 +12,11 @@ means no new spike, not no open question.
 Mix quick micro-payoffs (a lie caught within two pages or one scene) with slow burns (the opening
 question landing at the end), so the audience can never predict exactly when a twist will hit.
 
+## Partial answers are allowed
+The central question can be answered in layers: the surface layer (what happened) may land
+before the end, as long as the deepest layer (why, and what it means for the protagonist) lands
+in the Reckoning. Write the central question so it names the deepest layer.
+
 ## Pay off before stacking
 At any point, keep open **the central question plus at most two other major questions**. Closing
 one loop buys the trust to open a riskier one. In an outline, list the open questions after every
@@ -22,5 +27,8 @@ episode or chapter group to check this.
   small confirmations forced out one by one inside a single confrontation count as one. In a
   short story, a quiet beat (a paragraph of stillness or routine) can stand in for a quiet scene.
 - Every episode ends on the same kind of cliffhanger (always a door opening, always a phone call).
+  In a contained story where one device is the setting itself (a phone, a single room), the
+  device may repeat; vary what each ending changes instead: new information, a new threat, a
+  forced choice, a silence, a reversal of who holds power.
 - A question opened early and never mentioned again until the end.
 - Twists the audience could predict from the episode number alone.

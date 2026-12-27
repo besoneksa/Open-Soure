@@ -43,6 +43,9 @@ Pay off the central question completely, leaving an emotional sting instead of s
   along" revealed only now), or an open hook for season two.
 - Fresh: the answer reframes earlier scenes, the recurring object appears one last time with its
   final meaning, and the sting is about what the characters lost or became.
+- One beat early, not open: the central question must be fully answered before the final beat.
+  What the ending may leave unseen is a character's reaction or next small action, never a
+  plot fact. Test: after the last line, can the reader state the answer to the central question?
 
 ## Illusion of novelty
 
@@ -54,6 +57,7 @@ the expected version and one for the twist on it.
 
 | Length | Suggested use |
 |---|---|
+| Short story (3-6 sections) | Fracture → one or two middle moves (False Answer, Complicity or Reversal) → Reckoning; the Cost can sit inside the Reckoning |
 | 3-4 episodes / 12-16 chapters | Fracture → False Answer + Complicity merged → Cost + Reversal merged → Reckoning |
 | 6 episodes / 24-30 chapters | One move per unit, in whatever middle order serves the story |
 | 8-10 episodes / 32-50 chapters | Repeat False Answer or Leverage Reversal with a new face; add a second Cost that is higher than the first |

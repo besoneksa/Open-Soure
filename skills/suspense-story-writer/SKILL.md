@@ -19,8 +19,10 @@ Before outlining, get these (ask only for what is missing; offer a default if th
 
 1. **Premise** in one or two sentences.
 2. **Main setting**: a single contained location, a city, an isolated site.
-3. **Format and length**: limited series (how many episodes), serialized novel (how many
-   chapters), web serial, or pitch package. Default: 6 episodes or 24-30 short chapters.
+3. **Format and length**: short story (word count), limited series (how many episodes),
+   serialized novel (how many chapters), web serial (how many installments), or pitch package.
+   Default: 6 episodes or 24-30 short chapters; for a short story, 2,000-5,000 words in 4-6
+   sections.
 4. **Tone blend**, e.g. intimate domestic thriller, grounded sci-fi procedural.
 5. **World mode**: grounded or speculative (see below). If the premise invites an uncanny
    reading and the user has not said, offer both versions briefly and let them choose.
@@ -50,20 +52,56 @@ Several rules talk about a "unit" or a "scene". Define them by format before app
 |---|---|---|
 | Limited series | Episode | One continuous time and place |
 | Serialized novel | Chapter group (episode equivalent); each chapter ends one beat early | One continuous time and place |
+| Web serial | Installment (one post or upload) | One continuous time and place |
 | Short story (under ~10,000 words) | Section between breaks | One continuous time and place |
 
 **The final unit is exempt from the re-hook.** It ends on the Reckoning's emotional sting, one beat
 early, with no new loop opened.
 
 **Short stories scale down the cast**: 2-4 core characters. The protagonist and the main
-antagonist get full cards (want, flaw, secret); everyone else needs a want and one telling trait.
-Give a secondary character a secret only if it pays off.
+antagonist get full cards; everyone else needs a want and one telling trait. Give a secondary
+character a secret only if it pays off.
+
+**Who counts as a core character**: anyone whose choices change the plot, on the page or off it
+(a character who acts only through messages still counts). Walk-ons who only deliver
+information do not.
+
+**Turning points scale with length**:
+
+| Length | Major turning points |
+|---|---|
+| Short story under 3,000 words | 3-4 |
+| Short story 3,000-10,000 words | 4-5 |
+| Novella, or a series of 3-4 episodes | 5-6 |
+| Limited series of 6+ episodes, or a novel | 6-8 |
+
+**A full character card** has four fields: what they want, the flaw that will drive a twist, the
+secret they keep, and the line they won't cross (what they will not give up). Use the same four
+fields everywhere.
+
+## When the user asks for a hook, a twist or a dramatic shift
+
+- **Hook**: the first line or first short paragraph carries the stakes and the big question
+  together (dopamine-loop.md steps 1 and 2). Test: could someone stop reading after the first
+  paragraph and still say what is at risk and what they want to know?
+- **Dramatic shift / big twist**: the story's largest head fake. Build it from the Complicity
+  Turn or the Leverage Reversal (escalation-moves.md), place it around two thirds to three
+  quarters of the way through, plant it at least twice before, and make it change how earlier
+  scenes read, not only what happens next.
+
+## Point of view and tense
+
+Choose them before writing and keep them consistent. A first-person narrator telling the story
+afterwards knows the ending: they may stay silent about it or show themselves avoiding it, but may
+not state anything false about what they knew at the time (continuity.md, narrator honesty), and
+should not tease the ending ("if only I had known") more than once.
 
 ## Tasks
 
 | The user wants | Do this |
 |---|---|
 | An outline from a premise | Character cards → central question → escalation outline → checklist |
+| A short story | Same as an outline, using the short-story rows in Units and scale and the short-story output format, then write the prose |
 | To map a finished novel to episodes | Read the chapters, find the turning points, group into mini-arcs ([series-design.md](references/series-design.md)) |
 | A scene | Apply [scene-craft.md](references/scene-craft.md) and the four-step loop in [dopamine-loop.md](references/dopamine-loop.md); end one beat early |
 | A short-form video, trailer or episode opening | Run the four-step loop: stakes, big question, head fake, re-hook |
@@ -73,8 +111,7 @@ Give a secondary character a secret only if it pays off.
 ## Building an outline
 
 1. **Character cards first** (4-8 core characters whose goals collide; 2-4 in a short story,
-   see Units and scale). For each: what they
-   want, the flaw that will drive a twist, the secret they keep, and what they will not give up.
+   see Units and scale). Give each a full card (want, flaw, secret, line they won't cross).
    Antagonists get understandable motives; protagonists get real blind spots.
 2. **The central question**: the one thing viewers or readers need answered, and the clock or
    mystery that guarantees it will be answered by the end (a heist, disappearance, trial,
@@ -82,7 +119,8 @@ Give a secondary character a secret only if it pays off.
 3. **Pick and order the escalation moves** from
    [references/escalation-moves.md](references/escalation-moves.md). Only two positions are
    fixed: the **Fracture** opens, the **Reckoning** closes. Everything between can be reordered,
-   combined, split or repeated with a new twist. Aim for 6-8 major turning points across the story.
+   combined, split or repeated with a new twist. Size the number of major turning points to the
+   length (see the table in Units and scale).
 4. **Break the pattern on purpose**: for each move, write the version the audience expects, then
    change its motive or consequence (the *illusion of novelty*). The beat should feel familiar
    while it lands and surprising afterwards.
@@ -120,7 +158,10 @@ Tone blend and 2-3 comps
 World mode (grounded, or speculative: the rule and its cost)
 Central question and the clock
 Recurring object or space, and how its meaning changes
-Characters (want / flaw / secret)
+Characters (want / flaw / secret / line they won't cross)
 Episode or chapter group N: mini-goal / stakes and question / escalation move used / the expected version and the twist on it / re-hook at the end / open questions after it
 Ending: how the central question is paid off and the emotional sting it leaves
 ```
+
+For a short story, use the same format with these changes: drop the comps if they do not help,
+list point of view and tense, and replace "Episode or chapter group N" with "Section N".
