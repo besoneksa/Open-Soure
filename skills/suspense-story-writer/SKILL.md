@@ -33,7 +33,8 @@ psychological or domestic thriller: realistic budget, strongest actor showcase, 
 |---|---|
 | An outline from a premise | Character cards → central question → escalation outline → checklist |
 | To map a finished novel to episodes | Read the chapters, find the turning points, group into mini-arcs ([series-design.md](references/series-design.md)) |
-| A scene | Apply [scene-craft.md](references/scene-craft.md); end one beat early |
+| A scene | Apply [scene-craft.md](references/scene-craft.md) and the four-step loop in [dopamine-loop.md](references/dopamine-loop.md); end one beat early |
+| A short-form video, trailer or episode opening | Run the four-step loop: stakes, big question, head fake, re-hook |
 | A review of a draft | Run [checklist.md](references/checklist.md), quote the weak spots, give concrete rewrites |
 | A pitch | One-page series bible: logline, tone blend and comps, characters, escalation outline, why it is producible |
 
@@ -52,8 +53,10 @@ psychological or domestic thriller: realistic budget, strongest actor showcase, 
 4. **Break the pattern on purpose**: for each move, write the version the audience expects, then
    change its motive or consequence (the *illusion of novelty*). The beat should feel familiar
    while it lands and surprising afterwards.
-5. **Lay out episodes or chapter groups**. Each unit gets its own mini-goal and ends on a
-   reversal, new information or a moral trap, never a neat wrap-up.
+5. **Lay out episodes or chapter groups**. Each unit runs the four-step loop from
+   [references/dopamine-loop.md](references/dopamine-loop.md): stakes and a question up front, a
+   head fake inside, and a re-hook at the end (a reversal, new information or a moral trap, never
+   a neat wrap-up).
 6. **Check tension** with [references/tension.md](references/tension.md): spikes alternate with
    quiet dread, payoffs vary in timing, and no more than the central question plus two major
    questions are open at once.
@@ -67,6 +70,6 @@ Tone blend and 2-3 comps
 Central question and the clock
 Recurring object or space, and how its meaning changes
 Characters (want / flaw / secret)
-Episode or chapter group N: mini-goal / escalation move used / the expected version and the twist on it / ending reversal / open questions after it
+Episode or chapter group N: mini-goal / stakes and question / escalation move used / the expected version and the twist on it / re-hook at the end / open questions after it
 Ending: how the central question is paid off and the emotional sting it leaves
 ```
