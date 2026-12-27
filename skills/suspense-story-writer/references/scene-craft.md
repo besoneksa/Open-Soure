@@ -1,7 +1,9 @@
 # Scene craft
 
 ## Every scene
-- **Shift power or reveal a secret.** If neither happens, cut or merge the scene.
+- **Shift power or reveal a secret.** If neither happens, cut or merge the scene. A quiet
+  scene after a major reveal still has to reveal something small (a detail, a feeling, what a
+  character now knows); calm on the surface is fine, empty is not.
 - **Pressure, not research.** Replace solo scrolling, reading files or long exposition with a
   face-to-face scene where asking the question puts the character at risk.
 - **End one beat early.** Stop when the threat lands or the door opens; let imagination carry the

@@ -26,6 +26,8 @@ Before outlining, get these (ask only for what is missing; offer a default if th
 4. **Tone blend**, e.g. intimate domestic thriller, grounded sci-fi procedural.
 5. **World mode**: grounded or speculative (see below). If the premise invites an uncanny
    reading and the user has not said, offer both versions briefly and let them choose.
+6. **Point of view and tense** for prose (see below). Default: close third person, past tense;
+   first person when the story turns on the narrator's own secret.
 
 If the user has no premise or subgenre, offer the trade-offs in
 [references/series-design.md](references/series-design.md) and recommend a contained
@@ -66,7 +68,13 @@ character a secret only if it pays off.
 (a character who acts only through messages still counts). Walk-ons who only deliver
 information do not.
 
-**Turning points scale with length**:
+**A major turning point** is a beat after which the protagonist's situation, goal or
+understanding is different and cannot go back: each escalation move used, including the
+Fracture and the Reckoning, counts as one. Section endings, small head fakes and confirmations
+inside a scene do not count unless they change the situation that way.
+
+**Turning points scale with length** (use the planned length; the ranges overlap at the edges, so
+a story near a boundary may use either count):
 
 | Length | Major turning points |
 |---|---|
@@ -86,7 +94,7 @@ fields everywhere.
   paragraph and still say what is at risk and what they want to know?
 - **Dramatic shift / big twist**: the story's largest head fake. Build it from the Complicity
   Turn or the Leverage Reversal (escalation-moves.md), place it around two thirds to three
-  quarters of the way through, plant it at least twice before, and make it change how earlier
+  quarters of the way through, measured by word count, plant it at least twice before, and make it change how earlier
   scenes read, not only what happens next.
 
 ## Crime detail: expertise, not instructions
@@ -155,7 +163,9 @@ Knowing the rules is not the same as following them. Before you hand over any ou
 2. For every item, either quote the line that satisfies it or quote the line that breaks it.
    "Looks fine" is not an answer.
 3. Fix every break, then re-check the fixed passages against the continuity ledger.
-4. Hand over the work, then a short list of what the review found and changed.
+4. Run the full checklist a second time on the fixed version, item by item again: fixes create
+   new errors. Repeat until a full pass finds nothing to fix.
+5. Hand over the work, then a short list of what the review found and changed.
 
 Do not report a rule as applied unless you can point to the line that applies it.
 

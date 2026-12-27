@@ -18,14 +18,14 @@ breaks it.
 - [ ] World mode decided up front; if speculative, one rule shown early, with a cost, that never rescues the protagonist
 
 ## Scenes
-- [ ] Every scene shifts power or reveals a secret
+- [ ] Every scene shifts power or reveals a secret (a quiet scene after a reveal counts if it reveals something small: a detail, a feeling, what a character now knows)
 - [ ] No passive research or exposition scenes (a plant may sit inside an active scene, or be pushed on a character by someone else; a solo reading beat stays within about 5 lines or 60 words and leads straight to action)
 - [ ] Emotion shown in actions, objects and choices
 - [ ] Recurring object or space changes meaning each time it returns
 - [ ] Scenes and units end one beat early, on a reversal, new information or a moral trap
 
 ## Tension
-- [ ] Every unit (as defined in SKILL.md, Units and scale) has stakes (someone to root for, something at risk, a clock), a question, a head fake and a re-hook; the final unit ends on the sting instead
+- [ ] Every unit (as defined in SKILL.md, Units and scale) has stakes (someone to root for, something at risk, a clock; in a short story the story-level clock is enough if each section moves closer to it), a question, a head fake and a re-hook; the final unit ends on the sting instead
 - [ ] Every head fake is set up earlier and makes sense on a rewatch
 - [ ] Spikes alternate with quiet dread
 - [ ] Payoff timing varies
