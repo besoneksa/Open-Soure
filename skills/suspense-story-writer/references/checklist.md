@@ -39,6 +39,8 @@ breaks it.
 - [ ] No coincidence carries a key turn; if two facts connect, the story shows why
 - [ ] Stock phrases cut ("the way men smile when...", "something moved in his face")
 
+- [ ] Crime and security detail conveys expertise without steps, tools, quantities or settings that would work in real life
+
 ## Continuity (for prose)
 - [ ] Ledger built and every scene re-read against it (references/continuity.md)
 - [ ] Visible injuries and objects get reactions; every moved object has a mover
