@@ -22,10 +22,25 @@ Before outlining, get these (ask only for what is missing; offer a default if th
 3. **Format and length**: limited series (how many episodes), serialized novel (how many
    chapters), web serial, or pitch package. Default: 6 episodes or 24-30 short chapters.
 4. **Tone blend**, e.g. intimate domestic thriller, grounded sci-fi procedural.
+5. **World mode**: grounded or speculative (see below). If the premise invites an uncanny
+   reading and the user has not said, offer both versions briefly and let them choose.
 
 If the user has no premise or subgenre, offer the trade-offs in
 [references/series-design.md](references/series-design.md) and recommend a contained
 psychological or domestic thriller: realistic budget, strongest actor showcase, constant friction.
+
+## World mode: decide it up front
+
+Settle this before outlining, and never switch modes in the reveal.
+
+- **Grounded**: every mystery has a human explanation (motive, error, crime, system). Eerie
+  premises still work: deliver the uncanny feeling, then explain it with a human reason.
+- **Speculative**: allowed, with **one clear rule** that is shown early (by the end of the first
+  unit or third of the story), has a **cost**, and creates the crisis. The rule must never rescue
+  the protagonist at the end, and no second rule may appear late to fix the plot.
+
+A parallel world, a ghost or "dead all along" is a valid premise when it is the known rule from
+the start. It is a cliché when it arrives as the final surprise that cancels the story.
 
 ## Tasks
 
@@ -67,6 +82,7 @@ psychological or domestic thriller: realistic budget, strongest actor showcase, 
 ```
 Title / logline (one sentence)
 Tone blend and 2-3 comps
+World mode (grounded, or speculative: the rule and its cost)
 Central question and the clock
 Recurring object or space, and how its meaning changes
 Characters (want / flaw / secret)
