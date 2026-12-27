@@ -50,7 +50,7 @@ the start. It is a cliché when it arrives as the final surprise that cancels th
 | To map a finished novel to episodes | Read the chapters, find the turning points, group into mini-arcs ([series-design.md](references/series-design.md)) |
 | A scene | Apply [scene-craft.md](references/scene-craft.md) and the four-step loop in [dopamine-loop.md](references/dopamine-loop.md); end one beat early |
 | A short-form video, trailer or episode opening | Run the four-step loop: stakes, big question, head fake, re-hook |
-| A review of a draft | Run [checklist.md](references/checklist.md), quote the weak spots, give concrete rewrites |
+| A review of a draft | Run [checklist.md](references/checklist.md) and [continuity.md](references/continuity.md), quote the weak spots, give concrete rewrites |
 | A pitch | One-page series bible: logline, tone blend and comps, characters, escalation outline, why it is producible |
 
 ## Building an outline
@@ -76,6 +76,11 @@ the start. It is a cliché when it arrives as the final surprise that cancels th
    quiet dread, payoffs vary in timing, and no more than the central question plus two major
    questions are open at once.
 7. Run [references/checklist.md](references/checklist.md) before handing the outline over.
+
+**After writing any prose** (a scene, a chapter or a whole story), run the continuity check in
+[references/continuity.md](references/continuity.md): build the ledger (timeline, physical
+state, objects, contact, knowledge, narrator honesty, open mysteries, world rule), re-read every
+scene against it, and fix what breaks before handing it over.
 
 ## Output format for an outline
 
