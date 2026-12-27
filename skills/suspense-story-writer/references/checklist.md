@@ -1,23 +1,25 @@
 # Checklist before handing over an outline, scene or review
 
 Go through it item by item and quote the line that meets or breaks each item (see the
-self-review section in SKILL.md).
+self-review section in SKILL.md). For items that check for an absence (the clichés), answer
+"absent" and quote the line where the story came closest and avoided it, or quote the line that
+breaks it.
 
 ## Story
 - [ ] One central question with a clock or mystery that guarantees an answer
-- [ ] Cast sized to the format: 4-8 core characters with want, flaw and secret (series, novel); 2-4 in a short story, full cards for protagonist and antagonist
+- [ ] Cast sized to the format: 4-8 core characters with full cards (want / flaw / secret / line they won't cross) for series and novels; 2-4 in a short story, full cards for protagonist and antagonist
 - [ ] Antagonist motives make sense from inside; protagonist has a real blind spot
 - [ ] Fracture is an irreversible choice the protagonist makes
 - [ ] Every twist traces back to a character flaw or an earlier setup
 - [ ] Every move has an expected version and a twist on its motive or consequence
-- [ ] 6-8 major turning points; no subplot that does not feed the core
+- [ ] Major turning points sized to the length (SKILL.md, Units and scale); no subplot that does not feed the core
 - [ ] Reckoning pays off the central question fully, with an emotional sting and no sequel bait
 
 - [ ] World mode decided up front; if speculative, one rule shown early, with a cost, that never rescues the protagonist
 
 ## Scenes
 - [ ] Every scene shifts power or reveals a secret
-- [ ] No passive research or exposition scenes (a plant may sit inside an active scene, or be pushed on a character by someone else; a solo reading beat stays under a few lines and leads straight to action)
+- [ ] No passive research or exposition scenes (a plant may sit inside an active scene, or be pushed on a character by someone else; a solo reading beat stays within about 5 lines or 60 words and leads straight to action)
 - [ ] Emotion shown in actions, objects and choices
 - [ ] Recurring object or space changes meaning each time it returns
 - [ ] Scenes and units end one beat early, on a reversal, new information or a moral trap
@@ -31,7 +33,7 @@ self-review section in SKILL.md).
 
 ## Prose craft
 - [ ] No character explains their plan or motives unprompted; motives surface under pressure (an offer or threat in a negotiation is fine: The Cost often needs one)
-- [ ] The price the protagonist pays happens in a scene, not in a summary
+- [ ] The main price the protagonist pays happens in a scene, not in a summary; secondary costs may land as an event on the page (a message, a line of dialogue), not as narrator summary
 - [ ] Every threat set up is tested or paid off on the page, not dissolved
 - [ ] The main antagonist appears or acts on the page at least once
 - [ ] No coincidence carries a key turn; if two facts connect, the story shows why

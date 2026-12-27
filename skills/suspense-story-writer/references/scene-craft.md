@@ -11,7 +11,8 @@
 Every twist needs a plant, but a plant must not become a research scene. In order of preference:
 put it inside an active scene (an object in the room, a line in an argument); have another
 character push it on the protagonist (someone shows the photo, reads the message aloud); or, as a
-last resort, a solo beat of a few lines that leads straight into action.
+last resort, a solo beat of about 5 lines (roughly 60 words) at most that leads straight into
+action.
 
 ## Dramatic irony
 Let the audience see a lie, an object or a threat slightly before a character does, so quiet
@@ -50,7 +51,9 @@ fight over one of them.
 ## Show the cost, don't summarize it
 The moment the protagonist pays the price is a scene, not a line in an epilogue. Summaries are
 fine for aftermath (dates, verdicts, who went where), but the emotional payment must happen on
-the page, with the people it hurts in the room.
+the page, with the people it hurts in the room. This applies to the main price; secondary costs
+(a job lost, a friendship ended) may land as a single event on the page, such as a message or a
+line of dialogue, but not as narrator summary.
 
 ## Threats must be tested
 A threat set up in the story (a man waiting outside, a deadline, a watching camera) must be

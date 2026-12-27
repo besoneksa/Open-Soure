@@ -33,6 +33,8 @@ loops remove the gap where people swipe or click away.
 - Close one, open one: re-hooks must respect the open-questions limit (the central question plus
   at most two).
 - The final unit opens no new loop: it ends on the Reckoning's sting.
+- Scale for short units: in a short-story section, the head fake can be small (a line that
+  points one way and lands another) rather than a full plot turn.
 
 ## Example
 
