@@ -11,7 +11,15 @@ scene under pressure. Formula is the enemy: use the moves as tools, never as a c
 in order.
 
 Write the story in the language the user writes in, unless they ask for another. Keep names,
-places and cultural detail true to the setting they choose.
+places and cultural detail true to the setting they choose. For Arabic, read
+[references/writing-in-arabic.md](references/writing-in-arabic.md) first: register (MSA or
+dialect), counting length, and extra language checks. For any language, check grammar, dialect
+consistency and cultural accuracy during the self-review.
+
+**Numbers in this skill are targets, not laws.** Lengths, turning-point counts and the position
+of the big twist guide the plan. A story may depart from them when the departure serves it, as
+long as the plan or the review states the reason in one line. Never pad or cut a story only to
+hit a number.
 
 ## Start: what you need
 
@@ -73,8 +81,9 @@ understanding is different and cannot go back: each escalation move used, includ
 Fracture and the Reckoning, counts as one. Section endings, small head fakes and confirmations
 inside a scene do not count unless they change the situation that way.
 
-**Turning points scale with length** (use the planned length; the ranges overlap at the edges, so
-a story near a boundary may use either count):
+**Turning points scale with length** (use the planned length, in English-equivalent words; a
+story within about 10% of a boundary may use either count; a merged move, such as the Cost inside
+the Reckoning, counts as one):
 
 | Length | Major turning points |
 |---|---|
@@ -137,7 +146,9 @@ should not tease the ending ("if only I had known") more than once.
    [references/escalation-moves.md](references/escalation-moves.md). Only two positions are
    fixed: the **Fracture** opens, the **Reckoning** closes. Everything between can be reordered,
    combined, split or repeated with a new twist. Size the number of major turning points to the
-   length (see the table in Units and scale).
+   length (see the table in Units and scale). Place the big twist on the outline now, with the
+   rough share of the length that comes before it, so its position is fixed by structure rather
+   than corrected after drafting.
 4. **Break the pattern on purpose**: for each move, write the version the audience expects, then
    change its motive or consequence (the *illusion of novelty*). The beat should feel familiar
    while it lands and surprising afterwards.
@@ -163,8 +174,9 @@ Knowing the rules is not the same as following them. Before you hand over any ou
 2. For every item, either quote the line that satisfies it or quote the line that breaks it.
    "Looks fine" is not an answer.
 3. Fix every break, then re-check the fixed passages against the continuity ledger.
-4. Run the full checklist a second time on the fixed version, item by item again: fixes create
-   new errors. Repeat until a full pass finds nothing to fix.
+4. Run the checklist again on the fixed version: fixes create new errors. Re-check in full, with
+   quotes, every item a fix could have touched; for the rest, "unchanged since pass N" is enough.
+   Repeat until a pass finds nothing to fix.
 5. Hand over the work, then a short list of what the review found and changed.
 
 Do not report a rule as applied unless you can point to the line that applies it.
