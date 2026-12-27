@@ -1,5 +1,8 @@
 # Checklist before handing over an outline, scene or review
 
+Go through it item by item and quote the line that meets or breaks each item (see the
+self-review section in SKILL.md).
+
 ## Story
 - [ ] One central question with a clock or mystery that guarantees an answer
 - [ ] 4-8 core characters, each with a want, a flaw and a secret
@@ -25,6 +28,14 @@
 - [ ] Spikes alternate with quiet dread
 - [ ] Payoff timing varies
 - [ ] Never more than the central question plus two major questions open
+
+## Prose craft
+- [ ] No character explains their plan or motives unprompted; motives surface under pressure
+- [ ] The price the protagonist pays happens in a scene, not in a summary
+- [ ] Every threat set up is tested or paid off on the page, not dissolved
+- [ ] The main antagonist appears or acts on the page at least once
+- [ ] No coincidence carries a key turn; if two facts connect, the story shows why
+- [ ] Stock phrases cut ("the way men smile when...", "something moved in his face")
 
 ## Continuity (for prose)
 - [ ] Ledger built and every scene re-read against it (references/continuity.md)

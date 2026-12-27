@@ -33,4 +33,23 @@ an actor play this moment without the narration?
 
 ## Moral grayness
 Audiences stay to argue about who is right. Give antagonists motives that make sense from inside
-and protagonists blind spots they pay for. Avoid villains who explain their plan.
+and protagonists blind spots they pay for.
+
+## Reveal through conflict, not explanation
+Never let a character, villain or ally, lay out their plan or motives in a speech. Let the
+motive surface under pressure: in a negotiation, a threat, a slip, an action the other side has
+to read. If a character explains three things in a row without being forced to, rewrite it as a
+fight over one of them.
+
+## Show the cost, don't summarize it
+The moment the protagonist pays the price is a scene, not a line in an epilogue. Summaries are
+fine for aftermath (dates, verdicts, who went where), but the emotional payment must happen on
+the page, with the people it hurts in the room.
+
+## Threats must be tested
+A threat set up in the story (a man waiting outside, a deadline, a watching camera) must be
+tested or paid off on the page. It may not simply dissolve when it is no longer convenient.
+
+## The antagonist on the page
+The person driving the opposition must appear or act on the page at least once, even briefly:
+a line of dialogue, a message in their own voice, a choice we see them make.

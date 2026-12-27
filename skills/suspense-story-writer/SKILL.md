@@ -82,6 +82,18 @@ the start. It is a cliché when it arrives as the final surprise that cancels th
 state, objects, contact, knowledge, narrator honesty, open mysteries, world rule), re-read every
 scene against it, and fix what breaks before handing it over.
 
+## Self-review before handing over (mandatory)
+
+Knowing the rules is not the same as following them. Before you hand over any outline or prose:
+
+1. Go through [references/checklist.md](references/checklist.md) **item by item**.
+2. For every item, either quote the line that satisfies it or quote the line that breaks it.
+   "Looks fine" is not an answer.
+3. Fix every break, then re-check the fixed passages against the continuity ledger.
+4. Hand over the work, then a short list of what the review found and changed.
+
+Do not report a rule as applied unless you can point to the line that applies it.
+
 ## Output format for an outline
 
 ```
