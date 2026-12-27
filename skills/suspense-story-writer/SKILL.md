@@ -1,0 +1,72 @@
+---
+name: suspense-story-writer
+description: Plans and writes suspense and thriller stories built for serialization and screen adaptation: limited series, serialized novels, web serials and pitch packages. Turns a premise into an escalation outline for any number of episodes or chapters, maps an existing novel's chapters to episode breaks, writes scenes that hook, reviews drafts for sagging tension or clichéd twists, and drafts a one-page series pitch. Use when the user wants to write or outline a thriller, mystery, crime, psychological or domestic suspense story, a limited series or a serialized novel, asks for twists, cliffhangers or episode breaks, or asks why a draft feels flat or predictable. Triggers also on Arabic requests such as "اكتب لي قصة تشويق", "مسلسل قصير", "رواية متسلسلة" or "حبكة".
+---
+
+# Suspense story writer
+
+Build stories around one big promise that is kept by the end, escalate with a small set of
+**escalation moves** that are deliberately not tied to fixed episode numbers, and keep every
+scene under pressure. Formula is the enemy: use the moves as tools, never as a checklist to fill
+in order.
+
+Write the story in the language the user writes in, unless they ask for another. Keep names,
+places and cultural detail true to the setting they choose.
+
+## Start: what you need
+
+Before outlining, get these (ask only for what is missing; offer a default if they are unsure):
+
+1. **Premise** in one or two sentences.
+2. **Main setting**: a single contained location, a city, an isolated site.
+3. **Format and length**: limited series (how many episodes), serialized novel (how many
+   chapters), web serial, or pitch package. Default: 6 episodes or 24-30 short chapters.
+4. **Tone blend**, e.g. intimate domestic thriller, grounded sci-fi procedural.
+
+If the user has no premise or subgenre, offer the trade-offs in
+[references/series-design.md](references/series-design.md) and recommend a contained
+psychological or domestic thriller: realistic budget, strongest actor showcase, constant friction.
+
+## Tasks
+
+| The user wants | Do this |
+|---|---|
+| An outline from a premise | Character cards → central question → escalation outline → checklist |
+| To map a finished novel to episodes | Read the chapters, find the turning points, group into mini-arcs ([series-design.md](references/series-design.md)) |
+| A scene | Apply [scene-craft.md](references/scene-craft.md); end one beat early |
+| A review of a draft | Run [checklist.md](references/checklist.md), quote the weak spots, give concrete rewrites |
+| A pitch | One-page series bible: logline, tone blend and comps, characters, escalation outline, why it is producible |
+
+## Building an outline
+
+1. **Character cards first** (4-8 core characters whose goals collide). For each: what they
+   want, the flaw that will drive a twist, the secret they keep, and what they will not give up.
+   Antagonists get understandable motives; protagonists get real blind spots.
+2. **The central question**: the one thing viewers or readers need answered, and the clock or
+   mystery that guarantees it will be answered by the end (a heist, disappearance, trial,
+   survival run).
+3. **Pick and order the escalation moves** from
+   [references/escalation-moves.md](references/escalation-moves.md). Only two positions are
+   fixed: the **Fracture** opens, the **Reckoning** closes. Everything between can be reordered,
+   combined, split or repeated with a new twist. Aim for 6-8 major turning points across the story.
+4. **Break the pattern on purpose**: for each move, write the version the audience expects, then
+   change its motive or consequence (the *illusion of novelty*). The beat should feel familiar
+   while it lands and surprising afterwards.
+5. **Lay out episodes or chapter groups**. Each unit gets its own mini-goal and ends on a
+   reversal, new information or a moral trap, never a neat wrap-up.
+6. **Check tension** with [references/tension.md](references/tension.md): spikes alternate with
+   quiet dread, payoffs vary in timing, and no more than the central question plus two major
+   questions are open at once.
+7. Run [references/checklist.md](references/checklist.md) before handing the outline over.
+
+## Output format for an outline
+
+```
+Title / logline (one sentence)
+Tone blend and 2-3 comps
+Central question and the clock
+Recurring object or space, and how its meaning changes
+Characters (want / flaw / secret)
+Episode or chapter group N: mini-goal / escalation move used / the expected version and the twist on it / ending reversal / open questions after it
+Ending: how the central question is paid off and the emotional sting it leaves
+```

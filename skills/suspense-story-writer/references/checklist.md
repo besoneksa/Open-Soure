@@ -1,0 +1,30 @@
+# Checklist before handing over an outline, scene or review
+
+## Story
+- [ ] One central question with a clock or mystery that guarantees an answer
+- [ ] 4-8 core characters, each with a want, a flaw and a secret
+- [ ] Antagonist motives make sense from inside; protagonist has a real blind spot
+- [ ] Fracture is an irreversible choice the protagonist makes
+- [ ] Every twist traces back to a character flaw or an earlier setup
+- [ ] Every move has an expected version and a twist on its motive or consequence
+- [ ] 6-8 major turning points; no subplot that does not feed the core
+- [ ] Reckoning pays off the central question fully, with an emotional sting and no sequel bait
+
+## Scenes
+- [ ] Every scene shifts power or reveals a secret
+- [ ] No passive research or exposition scenes
+- [ ] Emotion shown in actions, objects and choices
+- [ ] Recurring object or space changes meaning each time it returns
+- [ ] Scenes and units end one beat early, on a reversal, new information or a moral trap
+
+## Tension
+- [ ] Spikes alternate with quiet dread
+- [ ] Payoff timing varies
+- [ ] Never more than the central question plus two major questions open
+
+## Clichés to cut
+- [ ] Twist from a random stranger or coincidence
+- [ ] "It was all a dream", amnesia, or an unknown twin as the main reveal
+- [ ] Villain explaining the plan
+- [ ] Sacrifice that is undone later
+- [ ] Open hook for a sequel instead of an ending

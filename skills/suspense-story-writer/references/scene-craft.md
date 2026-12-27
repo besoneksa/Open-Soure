@@ -1,0 +1,36 @@
+# Scene craft
+
+## Every scene
+- **Shift power or reveal a secret.** If neither happens, cut or merge the scene.
+- **Pressure, not research.** Replace solo scrolling, reading files or long exposition with a
+  face-to-face scene where asking the question puts the character at risk.
+- **End one beat early.** Stop when the threat lands or the door opens; let imagination carry the
+  suspense into the next scene.
+
+## Dramatic irony
+Let the audience see a lie, an object or a threat slightly before a character does, so quiet
+conversations turn tense. After a major reveal, a calm domestic scene where only the audience
+knows what changed is often stronger than another twist.
+
+## Twists from flaws
+A twist hits harder when it happens because someone was proud, loyal or desperate, not because a
+random stranger appeared. Trace every twist back to a character card.
+
+## Recurring object or space
+One locked room, voice note, receipt or shared hallway gives an instant cue each time the story
+circles back. Make its **meaning change** each time it returns (evidence → threat → weapon →
+memory), not just reappear.
+
+## Externalize internal conflict
+Keep prose rich, but show emotion in actions, objects and choices, not long monologues. Test: could
+an actor play this moment without the narration?
+
+## Screen-ready moments
+- 1-2 **signature locations** that do half the world-building (a remote station, a claustrophobic
+  apartment, a specific subculture).
+- **Visceral set pieces**: interrogations, confrontations, high-contrast reveals that would cut
+  cleanly into a trailer. Aim for at least one per episode or chapter group.
+
+## Moral grayness
+Audiences stay to argue about who is right. Give antagonists motives that make sense from inside
+and protagonists blind spots they pay for. Avoid villains who explain their plan.
