@@ -23,7 +23,9 @@ trust faster than a weak twist: the audience stops believing the twists are plan
 - **Every move of a key object has a mover.** If it changes place off screen, the story later
   shows or states who moved it.
 - **Fair play for hidden facts.** To hide a twist, the narration may stay silent or show the
-  character avoiding a thought; it may not state something false about what they know.
+  character avoiding a thought; it may not state something false about what they know. A line that is literally true but
+  chosen to mislead ("we didn't find it among his things") is fair, as long as the reveal makes the
+  reader see that it was true all along.
 - **Uncanny is not a free pass.** In a speculative story, an impossible event must come from the
   known rule; anything else still needs an ordinary explanation.
 

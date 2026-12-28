@@ -14,6 +14,8 @@ Decide both before writing and keep them consistent.
 - **One dialect per character**, matched to the setting and the character's background
   (a Jordanian from Irbid does not speak Egyptian). Characters from elsewhere may keep their own.
 - If the user writes in a dialect and names no preference, match their dialect for dialogue.
+  If their words fit several dialects (ابي, وش, زين are shared across the Gulf), pick the one that
+  fits the setting you chose, and say which in the plan.
 - **Inside dialogue**, numbers, times and fixed expressions follow the dialect ("ثنتين وربع", not
   "الثانية والربع").
 - **Names and kunyas** (أبو خليل, أم يوسف) stay fixed as names and are not inflected for case.

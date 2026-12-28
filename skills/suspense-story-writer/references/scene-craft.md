@@ -14,7 +14,9 @@ Every twist needs a plant, but a plant must not become a research scene. In orde
 put it inside an active scene (an object in the room, a line in an argument); have another
 character push it on the protagonist (someone shows the photo, reads the message aloud); or, as a
 last resort, a solo beat of about 5 lines (roughly 60 words) at most that leads straight into
-action.
+action. **Memory or flashback narration** that delivers a reveal may run longer, up to about 120
+words at a time; break anything longer with a present-moment beat (a gesture, a line of
+dialogue, an object) so the scene keeps moving.
 
 ## Dramatic irony
 Let the audience see a lie, an object or a threat slightly before a character does, so quiet
