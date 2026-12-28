@@ -74,16 +74,21 @@ character a secret only if it pays off.
 
 **Who counts as a core character**: anyone whose choices change the plot, on the page or off it
 (a character who acts only through messages still counts). Walk-ons who only deliver
-information do not.
+information do not. A dead or absent character whose past choices drive the plot (a will, a
+voice note) is the story's **ghost**, not part of the cast count. A character whose only act is
+a reaction that changes no plot fact counts as a walk-on, even if that reaction ends the story.
 
 **A major turning point** is a beat after which the protagonist's situation, goal or
 understanding is different and cannot go back: each escalation move used, including the
 Fracture and the Reckoning, counts as one. Section endings, small head fakes and confirmations
-inside a scene do not count unless they change the situation that way.
+inside a scene do not count unless they change the situation that way. A hint that points at a
+reveal (a camera, a name) is part of the reveal it leads to, not a turning point of its own.
 
 **Turning points scale with length** (use the planned length, in English-equivalent words; a
 story within about 10% of a boundary may use either count; a merged move, such as the Cost inside
-the Reckoning, counts as one):
+the Reckoning, counts as one, even if it spans two scenes, as long as one choice causes both; if
+the draft comes out shorter than planned, re-check the count against the actual length and state
+any departure):
 
 | Length | Major turning points |
 |---|---|
@@ -103,8 +108,10 @@ fields everywhere.
   paragraph and still say what is at risk and what they want to know?
 - **Dramatic shift / big twist**: the story's largest head fake. Build it from the Complicity
   Turn or the Leverage Reversal (escalation-moves.md), place it around two thirds to three
-  quarters of the way through, measured by word count, plant it at least twice before, and make it change how earlier
-  scenes read, not only what happens next.
+  quarters of the way through, measured by word count at the line where the reader first knows the truth (not the first
+  hint, not the full explanation), give or take about 5%, plant it at least twice before, and make it change how earlier
+  scenes read, not only what happens next. Quiet beats added after it pull the twist earlier as a
+  share of the story; budget them in the outline rather than adding them after drafting.
 
 ## Crime detail: expertise, not instructions
 
